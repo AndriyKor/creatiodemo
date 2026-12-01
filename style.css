@@ -1,0 +1,9 @@
+:root { --ink:#16202c; --muted:#5b6776; --line:#e3e8ee; --brand:#0f6e5c; --bg:#f6f8fa; }
+* { box-sizing:border-box; } body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, sans-serif; color:var(--ink); background:#fff; }
+header { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px max(16px, 6vw); border-bottom:1px solid var(--line); flex-wrap:wrap; }
+.logo { font-weight:700; font-size:20px; color:var(--brand); text-decoration:none; } nav a { margin-left:20px; color:var(--ink); text-decoration:none; } nav a:hover { color:var(--brand); }
+.hero { padding:64px max(16px, 6vw) 40px; background:var(--bg); } h1 { font-size:clamp(28px, 4vw, 44px); margin:0 0 12px; max-width:760px; }
+.hero p { color:var(--muted); max-width:640px; font-size:18px; } .cta { display:inline-block; margin-top:16px; padding:12px 20px; background:var(--brand); color:#fff; border-radius:6px; text-decoration:none; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:20px; padding:40px max(16px, 6vw); }
+.card { border:1px solid var(--line); border-radius:8px; padding:20px; } .card h2 { font-size:18px; margin:0 0 8px; } .card p { margin:0; color:var(--muted); }
+footer { padding:24px max(16px, 6vw); color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
